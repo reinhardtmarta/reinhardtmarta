@@ -6,8 +6,7 @@
 </div>
 
 ---
-
-> **REINHARDT SYSTEMS // PROFILE** &nbsp;·&nbsp; 🟢 **ONLINE**
+ 🟢 **ONLINE**
 
 ## Hello, stranger. · Olá, visitante.
 
