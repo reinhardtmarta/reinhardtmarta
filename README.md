@@ -34,9 +34,8 @@ Estudante de **Análise e Desenvolvimento de Sistemas** — UniFatecie, conclus�
 
 ##### *"Still surface, moving depth"*
 
-Construo minha base com cursos, labs práticos e projetos de aprendizado.
-
-*I build my foundation through courses, hands-on labs and learning projects.*
+Entendo sistemas de forma estrutural: analiso a arquitetura como um todo, testo limites na prática e construo ferramentas diretas para resolver problemas reais.
+*I understand systems structurally: I analyze the overall architecture, stress-test concepts in practice, and build straightforward tools to solve real problems.*
 
 </details>
 
