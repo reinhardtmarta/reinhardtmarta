@@ -35,6 +35,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** — UniFatecie, conclus�
 ##### *"Still surface, moving depth"*
 
 Entendo sistemas de forma estrutural: analiso a arquitetura como um todo, testo limites na prática e construo ferramentas diretas para resolver problemas reais.
+
 *I understand systems structurally: I analyze the overall architecture, stress-test concepts in practice, and build straightforward tools to solve real problems.*
 
 </details>
